@@ -32,6 +32,11 @@ This project predicts whether a movie review is **Positive** or **Negative** usi
 
 ---
 
+## 📸 App Preview
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66c28398-d0d9-4c58-9bf1-0bf8583d414c" />
+
+
 ## 🚀 How to Run
 
 ```bash
